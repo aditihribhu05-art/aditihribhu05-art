@@ -4,8 +4,8 @@
 
 ### 🛠️ Languages & Tools
 
-![Programming](https://img.shields.io/badge/Programming-82-informational?style=for-the-badge)
-![C Files](https://img.shields.io/badge/C%20Files-0-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Programming](https://img.shields.io/badge/Programming-1,510-informational?style=for-the-badge)
+![C Files](https://img.shields.io/badge/C%20Files-1000-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++ Files](https://img.shields.io/badge/C++%20Files-50-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java Files](https://img.shields.io/badge/Java%20Files-90-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python Files](https://img.shields.io/badge/Python%20Files-80-3776AB?style=for-the-badge&logo=python&logoColor=white)
