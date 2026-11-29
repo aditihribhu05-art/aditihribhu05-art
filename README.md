@@ -4,15 +4,14 @@
 
 ### 🛠️ Languages & Tools
 
-![Programming](https://img.shields.io/badge/Programming-1,510-informational?style=for-the-badge)
-![C Files](https://img.shields.io/badge/C%20Files-1000-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++ Files](https://img.shields.io/badge/C++%20Files-50-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java Files](https://img.shields.io/badge/Java%20Files-90-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python Files](https://img.shields.io/badge/Python%20Files-80-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML Files](https://img.shields.io/badge/HTML%20Files-100-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS Files](https://img.shields.io/badge/CSS%20Files-90-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript Files](https://img.shields.io/badge/JavaScript%20Files-100-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
+![Programming](https://img.shields.io/badge/Programming-0-informational?style=for-the-badge)
+![C Files](https://img.shields.io/badge/C%20Files-0-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++ Files](https://img.shields.io/badge/C++%20Files-0-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java Files](https://img.shields.io/badge/Java%20Files-0-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python Files](https://img.shields.io/badge/Python%20Files-0-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML Files](https://img.shields.io/badge/HTML%20Files-0-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS Files](https://img.shields.io/badge/CSS%20Files-0-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript Files](https://img.shields.io/badge/JavaScript%20Files-0-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ---
 
 ### 📂 Workspace & Projects
