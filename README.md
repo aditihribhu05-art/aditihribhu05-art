@@ -22,3 +22,18 @@
 ---
 
 ### 📊 GitHub Stats
+### 📊 The Silent Compiler's Coding Stats
+
+```text
++-------------------------------------------------------+
+|  The Silent Compiler's Coding Stats                   |
++-------------------------------------------------------+
+|  📄 Total C Files          :  0                       |
+|  📄 Total C++ Files        :  0                       |
+|  ☕ Total Java Files       :  0                       |
+|  🐍 Total Python Files     :  0                       |
+|  🌐 Total HTML Files       :  0                       |
+|  🎨 Total CSS Files        :  0                       |
+|  ⚡ Total JS Files         :  0                       |
++-------------------------------------------------------+
+```
