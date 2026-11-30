@@ -1,31 +1,34 @@
-<!-- ==================== BANNER & HEADER ==================== -->
-<!-- নিজের ব্যানার ইমেজের লিংক নিচে বসাও -->
-![Profile Banner](YOUR_BANNER_IMAGE_URL_HERE)
+<div align="center">
 
-<!-- ==================== INTRO & ANIMATION ==================== -->
+# ⚡ Silent Compiler
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" />
+`Clean Logic` · `Web Craft` · `Structured Practice`
 
-### Hi there, I'm The Silent Compiler 👋
-<!-- ==================== SKILLS & TECH STACK ==================== -->
-<!-- তোমার জানা ভাষা ও টুলস -->
-### Languages & Tools
-`C` `C++` `Java` `Python` `HTML5` `CSS3` `JavaScript`
+<br>
 
-<!-- ==================== SOCIAL & PROFILE LINKS ==================== -->
-<!-- তোমার সোশ্যাল বা কোডিং প্রোফাইলের লিংক -->
-### Connect With Me
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_USERNAME
-- YouTube: https://youtube.com/@YOUR_CHANNEL_HANDLE
-- Instagram: https://instagram.com/YOUR_INSTAGRAM_USERNAME
+[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)](https://github.com/aditihribhu05-art)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=ffffff)](https://github.com/aditihribhu05-art)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=ffffff)](https://github.com/aditihribhu05-art)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffffff)](https://github.com/aditihribhu05-art)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=ffffff)](https://github.com/aditihribhu05-art)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=ffffff)](https://github.com/aditihribhu05-art)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)](https://github.com/aditihribhu05-art)
 
-<!-- ==================== STATS & BADGES ==================== -->
-<!-- ভিজিটর কাউন্টার ও GitHub স্ট্যাটস -->
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blueviolet)
+</div>
 
-<!-- নিচের লাইনগুলো থেকে 'YOUR_GITHUB_USERNAME' বদলে দিলে স্ট্যাটস কার্ডও দেখাবে -->
-<!--
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark)
--->
+---
+
+### 🧩 Workspace & Focus
+
+* **Core Languages (`TRISHUL`)** — Writing and testing structured code in **C**, **C++**, **Java**, and **Python**.
+* **Frontend & UI (`MAYA`)** — Building interactive layouts and browser logic with **HTML**, **CSS**, and **JavaScript**.
+* **Workflow** — Keeping code organized in separate repositories with steady, consistent commits.
+
+---
+
+### 🛠️ Setup
+
+```text
+Editor   : VS Code & VS Code Insiders
+OS       : Windows 11
+Style    : Minimal, readable, and modular
