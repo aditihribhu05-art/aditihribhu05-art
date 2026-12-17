@@ -2,7 +2,7 @@
 
 # ⚡ Silent Compiler
 
-### `C` · `C++` · `Java` · `Python` · `HTML` · `CSS` · `JavaScript`
+### `C` · `C++` · `Java` · `Python` · `HTML` · `CSS` · `JavaScript`  `Hacking`
 
 *Quiet execution. Clean logic. Built layer by layer.*
 
