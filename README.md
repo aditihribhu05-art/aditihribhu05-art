@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="The Root Ronin Banner" width="100%" />
+  <img src="./banner.jpeg" alt="The Root Ronin Banner" width="100%" />
 </p>
 
 <div align="center">
