@@ -1,5 +1,8 @@
 <div align="center">
 
+<p align="center">
+  <img src="./banner.png" alt="The Root Ronin Banner" width="100%" />
+</p>
 # ⚡ Silent Compiler
 
 ### `C` · `C++` · `Java` · `Python` · `HTML` · `CSS` · `JavaScript`  `Hacking`
