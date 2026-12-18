@@ -1,8 +1,8 @@
 <div align="center">
 
 <p align="center">
-  <img src="./banner.png" alt="The Root Ronin Banner" width="100%" />
-</p>
+  <img src="Root r<img width="1493" height="640" alt="Root Ronin" src="https://github.com/user-attachments/assets/ac329829-24a3-410a-a868-3e30873f4a4e" />
+
 # ⚡ Silent Compiler
 
 ### `C` · `C++` · `Java` · `Python` · `HTML` · `CSS` · `JavaScript`  `Hacking`
